@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu te amo!</title>
+    
+    <style>
+        body{
+            background: #1E1B3A;
+        
+        }
+        .painel{
+             background-color: #7B68EE;
+             margin: auto;
+
+             width: 500px;
+             height: 500px;
+
+             border-radius: 20px;
+             text-align: center;
+             padding-top: 50px;
+
+             font-family: Georgia, 'Times New Roman', Times, serif;
+             color: #EAE9FF;
+        }
+
+        #sim{
+            height: 40px;
+            width: 60px;
+            background-color: #3DDC97;
+            border: 2px solid white;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-left: -50px;
+        }
+
+        #nao{
+            position: absolute;
+            height: 40px;
+            width: 60px;
+            background-color: #FF6B6B;
+            border: 2px solid white;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="painel">
+       <h1>Para minha namorada perfeita!</h1>
+       <img src="snoopy sem fundo.png" alt="snoopy" width="200">
+       <h5>Confirmar assinatura vitalícia de amor?</h5>
+
+      <a href="https://youtu.be/mNN4UCaIGHE?si=MepQSIFNw5owqMqy"><button id="sim">Sim</button></a>
+       <button onmouseover="fuja()" id="nao">Não</button>
+
+    </div>
+
+    <script>
+        function fuja() {
+    // pega o botão pelo id "nao"
+    var botaoNao = document.getElementById("nao");
+
+    // largura da tela do navegador
+    var larguraJanela = window.innerWidth;
+
+    // altura da tela do navegador
+    var alturaJanela = window.innerHeight;
+
+    // calcula o limite máximo no eixo X (horizontal)
+    // subtrai o tamanho do botão pra ele não sair da tela
+    var maxX = larguraJanela - botaoNao.offsetWidth;
+
+    // calcula o limite máximo no eixo Y (vertical)
+    var maxY = alturaJanela - botaoNao.offsetHeight;
+
+    // gera um número aleatório no eixo X
+    var aleatorioX = Math.floor(Math.random() * maxX);
+
+    // gera um número aleatório no eixo Y
+    var aleatorioY = Math.floor(Math.random() * maxY);
+
+    // move o botão para a posição X gerada
+    botaoNao.style.left = aleatorioX + "px";
+
+    // move o botão para a posição Y gerada
+    botaoNao.style.top = aleatorioY + "px";
+}
+        
+    </script>
+</body>
+</html>
